@@ -6,8 +6,6 @@ A privacy-first password strength tester and passphrase generator for cybersecur
 
 **▶ Open the tool:** https://dalyasg.github.io/passforge/
 
-![Preview](preview.jpg)
-
 ## Strength analysis
 - Estimates **entropy (bits)** from length and character pools, including Arabic letters
 - Penalises **common passwords**, keyboard/number sequences, repeated characters and the `Word1234` pattern
@@ -20,6 +18,14 @@ A privacy-first password strength tester and passphrase generator for cybersecur
 - One click sends a generated phrase to the tester, a nice "aha" moment in class
 
 🔒 Runs 100% in the browser. No network calls, so nothing typed is ever sent anywhere.
+
+## Project structure
+```
+index.html      markup
+css/style.css   styles (brand palette, RTL/LTR layout)
+js/i18n.js      Arabic/English interface switch
+js/app.js       application logic
+```
 
 ---
 Built by **Dalia Alotibi** · Cybersecurity Trainer
